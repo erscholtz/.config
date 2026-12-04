@@ -5,6 +5,7 @@
 !nixos/**
 !ghostty/
 !ghostty/**
+ghostty/host.ghostty
 !git/
 !git/**
 !fontconfig/

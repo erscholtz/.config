@@ -1,4 +1,4 @@
-{ config, lib, pkgs, herdr, ... }: {
+{ config, lib, pkgs, herdr, osConfig, ... }: {
   home.stateVersion = "25.11";
   home.username = "e";
   home.homeDirectory = "/home/e";
@@ -20,6 +20,7 @@
     fzf
     swaybg
     tmux
+    wl-clipboard
     copilot-language-server
     herdr.packages.${pkgs.system}.default
   ];
@@ -34,6 +35,11 @@
       ss = "${config.home.homeDirectory}/.config/zellij/sessionizer.sh";
     };
   };
+
+  # Per-machine ghostty settings (e.g. font size); included by ghostty/config.ghostty.
+  xdg.configFile."ghostty/host.ghostty".source =
+    config.lib.file.mkOutOfStoreSymlink
+      "${config.xdg.configHome}/ghostty/hosts/${osConfig.networking.hostName}.ghostty";
 
   home.file."Pictures/Wallpapers/wallhaven-e89l8k.jpg".source =
     config.lib.file.mkOutOfStoreSymlink

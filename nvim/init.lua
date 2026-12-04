@@ -21,6 +21,7 @@ vim.opt.completeopt = { "menu", "menuone", "noselect" }
 vim.opt.splitright = true
 vim.opt.splitbelow = true
 vim.opt.undofile = true
+vim.opt.clipboard = "unnamedplus"
 
 -- Some terminals/multiplexers (e.g. zellij) forward mouse hover as button-3
 -- events, which pops the right-click menu. Disable right-mouse entirely.

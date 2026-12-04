@@ -1,4 +1,5 @@
 theme = vague
 background-opacity = 0.92
 background-opacity-cells = true
-font-size = 10.5
+# per-machine settings (font-size etc.), linked by home-manager from hosts/<hostname>.ghostty
+config-file = ?host.ghostty
