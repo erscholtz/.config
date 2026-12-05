@@ -97,6 +97,7 @@ require("telescope").setup()
 require("config.cmp")
 require("config.autopairs")
 require("config.lsp")
+require("config.gitdiff")
 
 vim.keymap.set("n", "<leader>q", "<cmd>quit<cr>", { desc = "Quit" })
 vim.keymap.set("n", "<leader>w", "<cmd>write<cr>", { desc = "Write" })
